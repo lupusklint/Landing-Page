@@ -1,0 +1,284 @@
+/* header section */
+header {
+    background-color: #1F2937;
+    width: 100%;
+    height: auto;
+}
+
+header .navigation-tab {
+    display: flex;
+    justify-content: center;
+}
+
+header .navigation-tab div {
+    width: 500px;
+}
+
+header .logo h2 {
+    color: aliceblue;
+    text-align: start;
+    font-family: 'Roboto', sans-serif;
+}
+
+header .navigation-btn {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+header .navigation-btn nav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+header .navigation-btn nav a {
+    color: white;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+}
+
+header .hero {
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    color: white;
+}
+
+header .hero div {
+    width: 500px;
+    /* border: 2px solid orange; */
+}
+
+header .hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header .big-text {
+    text-align: start;
+    font-family: 'Roboto', sans-serif;
+}
+
+header .big-text h1 {
+    margin: 0;
+    line-height: 1;
+    font-size: clamp(24px, 5vw, 64px);
+    white-space: nowrap;
+}
+
+header .small-text p {
+    font-size: clamp(14px, 2vw, 20px);
+    white-space: nowrap;
+}
+
+header .small-text {
+    text-align: start;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+}
+
+header .sign-up {
+    align-items: center;
+}
+
+header .sign-up-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: #3882F6;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    padding: 8px 28px;
+    border-radius: 10px;
+    font-size: clamp(14px, 2vw, 18px);
+    padding: clamp(8px, 1.5vw, 14px) clamp(16px, 2.5vw, 28px);
+    border: clamp(1px, 0.3vw, 3px) solid #2563eb;
+    border-radius: clamp(6px, 1vw, 12px);
+}
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    height: 100%;
+}
+
+.hero .hero-image {
+    display: flex;
+    align-items: start;
+    justify-content: end;
+
+}
+
+.hero .hero-image img {
+    width: 70%; 
+    height: auto;
+}
+
+/* body section */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* main */
+
+/* about */
+.About {
+    /* border: 2px solid #3882F6; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 450px;
+}
+
+.About h2 {
+    color: #1F2937;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 900;
+}
+
+.About .pictures-container {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 500px;
+}
+
+.About .pictures-container div {
+    border: 2px solid #3882F6;
+    border-radius: 14px;
+    height: 200px;
+    width: 200px;
+}
+
+.About .pictures-container img {
+    border-radius: 12px;
+    width: 100%;
+    height: 100%;
+}
+
+.About .pictures-container p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 200;
+    font-size: clamp(8px, 2vw, 12px);
+}
+
+.bold-text {
+    font-weight: 500;
+}
+
+/* Inspiring Qoute */
+
+.qoute {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #E5E7EB;
+    height: 300px;
+    width: 100%;
+}
+
+.qoute div {
+    height: auto;
+}
+
+.qoute p {
+    text-align: end;
+    font-size: clamp(12px, 2vw, 24px);
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+}
+
+.qoute h1 {
+    margin: 0;
+    line-height: 1;
+    font-size: clamp(24px, 5vw, 100px);
+    white-space: nowrap;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+    font-style: italic;
+    color: #1F2937;
+}
+
+.newsletter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    /* border: 2px solid orange; */
+}
+
+.newsletter .ns-bg-color {
+    display: flex;
+    justify-content: center;
+    height: 125px;
+    width: 1000px;
+    background-color: #3882F6;
+    border-radius: 12px;
+    justify-content: space-around;
+}
+
+.ns-text h3{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+}
+
+.ns-text p {
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+    margin: 0;
+    line-height: 1;
+}
+
+.ns-sign-up-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: #3882F6;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: clamp(8px, 2vw, 12px);
+    padding: clamp(4px, 1.5vw, 5px) clamp(16px, 2.5vw, 28px);
+    border: clamp(1px, 0.3vw, 2px) solid #2563eb;
+    border-radius: clamp(2px, 1vw, 5px);
+    border-color: white;
+
+}
+
+.ns-sign-up {
+    display: flex;
+    align-items: center;
+    /* border: 2px solid orange; */
+}
+
+.ns-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* border: 2px solid orange; */
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background-color: #1F2937;
+}
+
+.footer p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 200;
+    font-size: clamp(8px, 2vw, 12px);
+    color: white;
+}
